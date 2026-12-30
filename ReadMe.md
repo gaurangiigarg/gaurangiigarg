@@ -39,11 +39,11 @@
 </table>
 
 <div align="center">
-  <img src="./assets/marquee.svg" alt="HTML5, CSS3, Node.js, Python, Git, Docker, Linux, React, TypeScript, JavaScript" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
+  <img src="./assets/marquee.svg" alt="HTML5, CSS3, Node.js, Python, Git, Docker, Linux, React, TypeScript, JavaScript" width="100%"/>
 </div>
 
 <br/>
