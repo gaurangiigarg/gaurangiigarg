@@ -18,6 +18,22 @@
   <img src="./assets/techstack.svg" alt="Technologies and skills" width="100%"/>
 </div>
 
+<table align="center" width="100%">
+<tr>
+<td width="50%" rowspan="2">
+  <img src="./assets/career.gif" alt="Learning while building" width="100%"/>
+</td>
+<td width="50%">
+  <img src="./assets/cat.gif" alt="Cat coding" width="100%"/>
+</td>
+</tr>
+<tr>
+<td width="50%">
+  <img src="./assets/data.gif" alt="Loading data" width="100%"/>
+</td>
+</tr>
+</table>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
 </div>
