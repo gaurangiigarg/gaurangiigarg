@@ -22,6 +22,26 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
 </div>
 
+<table align="center">
+<tr>
+<td rowspan="2">
+  <img src="./assets/career.gif" alt="Learning while building" width="440"/>
+</td>
+<td>
+  <img src="./assets/cat.gif" alt="Cat coding" width="300"/>
+</td>
+</tr>
+<tr>
+<td>
+  <img src="./assets/data.gif" alt="Loading data" width="300"/>
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
+</div>
+
 <br/>
 
 <table align="center" border="0" cellspacing="0" cellpadding="0">
