@@ -92,13 +92,13 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/gaurangi-garg-">
-    <img src="./assets/linkedin.svg" alt="LinkedIn" width="250" height="100" />
+    <img src="./assets/linkedin.svg" alt="LinkedIn" width="170" height="68" />
   </a>
   <a href="mailto:gaurangigg12@gmail.com">
-    <img src="./assets/gmail.svg" alt="Gmail" width="250" height="100" />
+    <img src="./assets/gmail.svg" alt="Gmail" width="170" height="68" />
   </a>
   <a href="https://www.instagram.com/gaurangi_gargg">
-    <img src="./assets/instagram.svg" alt="Instagram" width="250" height="100" />
+    <img src="./assets/instagram.svg" alt="Instagram" width="170" height="68" />
   </a>
 </div>
 
