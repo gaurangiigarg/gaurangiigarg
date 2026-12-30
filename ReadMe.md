@@ -18,19 +18,23 @@
   <img src="./assets/techstack.svg" alt="Technologies and skills" width="100%"/>
 </div>
 
-<br/><br/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
+</div>
+
+<br/>
 
 <table align="center" border="0" cellspacing="0" cellpadding="0">
 <tr>
 <td width="50%">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=gaurangiigarg&show_icons=true&theme=radical&count_private=true&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=gaurangiigarg&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=39FF7A&icon_color=39FF7A&text_color=C9D1D9&ring_color=39FF7A"
     height="270"
   />
 </td>
 <td width="50%">
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=gaurangiigarg&layout=compact&theme=radical&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=gaurangiigarg&layout=compact&hide_border=true&bg_color=0D1117&title_color=39FF7A&text_color=C9D1D9"
     height="270"
   />
 </td>
@@ -39,17 +43,17 @@
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=gaurangiigarg&theme=radical"
+    src="https://streak-stats.demolab.com?user=gaurangiigarg&hide_border=true&background=0D1117&ring=39FF7A&fire=39FF7A&currStreakNum=C9D1D9&sideNums=39FF7A&currStreakLabel=39FF7A&sideLabels=C9D1D9&dates=8B949E&stroke=0B6B2E"
     height="150"
   />
 </div>
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=gaurangiigarg.gaurangiigarg" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=gaurangiigarg.gaurangiigarg&left_color=0D1117&right_color=0B6B2E" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0575E6,100:00F5FD" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
 </div>
 
 <div align="center">
@@ -57,7 +61,7 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0575E6,100:00F5FD" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
 </div>
 
 <h2 align="center">🌐 Connect With Me</h2>
@@ -75,9 +79,9 @@
 </div>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=92EEFF&text=Thanks%20for%20Visiting!&fontSize=20&fontColor=ffffff&fontAlignY=75" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B6B2E,100:39FF7A&text=Thanks%20for%20Visiting!&fontSize=20&fontColor=ffffff&fontAlignY=75" />
 </div>
