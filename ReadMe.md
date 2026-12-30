@@ -1,23 +1,31 @@
 <div align="center">
   <img src="./assets/header.svg" alt="Gaurangi Garg - Computer Science Student" width="100%"/>
 </div>
-
+ 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0575E6,100:00F5FD" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
 </div>
-
+ 
+<div align="center">
+  <img src="./assets/gitlog.svg" alt="git log about Gaurangi" width="100%"/>
+</div>
+ 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0B6B2E,100:39FF7A" width="100%"/>
+</div>
+ 
 <h3 align="center">👩‍💻 About Me</h3>
-
+ 
 <table>
 <tr>
 <td width="60%" valign="middle">
-
+ 
 ```python
 class Developer:
     def __init__(self):
         self.name = "Gaurangi Garg"
         self.role = "Computer Science Student"
-
+ 
     def about(self):
         return {
             "skills": ["DSA", "AI/ML", "Full Stack"],
@@ -25,29 +33,29 @@ class Developer:
             "exploring": "Data Science & Problem Solving",
             "learning": "Learning while building"
         }
-
+ 
     def lifestyle(self):
         return [
             "🌙 Night Owl Coding",
             "🎧 Deep Focus Music"
         ]
 ```
-
+ 
 </td>
 <td width="40%" align="center" valign="middle">
-
+ 
 <img src="https://raw.githubusercontent.com/gaurangiigarg/gaurangiigarg/main/assets/Penguin.gif" width="100%"/>
-
+ 
 </td>
 </tr>
 </table>
-
+ 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0575E6,100:00F5FD" width="100%"/>
 </div>
-
+ 
 <h2 align="center">🚀 Tech Stack</h2>
-
+ 
 <div align="center">
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
@@ -67,9 +75,9 @@ class Developer:
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
 </div>
-
+ 
 <br/><br/>
-
+ 
 <table align="center" border="0" cellspacing="0" cellpadding="0">
 <tr>
 <td width="50%">
@@ -86,32 +94,32 @@ class Developer:
 </td>
 </tr>
 </table>
-
+ 
 <div align="center">
   <img
     src="https://streak-stats.demolab.com?user=gaurangiigarg&theme=radical"
     height="150"
   />
 </div>
-
+ 
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=gaurangiigarg.gaurangiigarg" />
 </div>
-
+ 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0575E6,100:00F5FD" width="100%"/>
 </div>
-
+ 
 <div align="center">
   <img alt="pencil drawing my contribution grid" src="https://raw.githubusercontent.com/gaurangiigarg/gaurangiigarg/output/pencil-contribution.svg" width="100%"/>
 </div>
-
+ 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0575E6,100:00F5FD" width="100%"/>
 </div>
-
+ 
 <h2 align="center">🌐 Connect With Me</h2>
-
+ 
 <div align="center">
   <a href="https://linkedin.com/in/gaurangi-garg-">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" />
@@ -123,11 +131,11 @@ class Developer:
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" />
   </a>
 </div>
-
+ 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </div>
-
+ 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=92EEFF&text=Thanks%20for%20Visiting!&fontSize=20&fontColor=ffffff&fontAlignY=75" />
 </div>
