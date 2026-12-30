@@ -92,13 +92,13 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/gaurangi-garg-">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" />
+    <img src="./assets/linkedin.svg" alt="LinkedIn" width="170" height="68" />
   </a>
   <a href="mailto:gaurangigg12@gmail.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" />
+    <img src="./assets/gmail.svg" alt="Gmail" width="170" height="68" />
   </a>
   <a href="https://www.instagram.com/gaurangi_gargg">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" />
+    <img src="./assets/instagram.svg" alt="Instagram" width="170" height="68" />
   </a>
 </div>
 
