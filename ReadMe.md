@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=92EEFF&text=Gaurangi%20Garg&fontSize=55&fontAlign=50&fontAlignY=45&desc=Computer%20Science%20Student&descSize=30&descAlign=50&descAlignY=65" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=92EEFF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;DSA+%26+Software+Development+Learner;Exploring+AI%2C+ML+%26+Data+Science;Creating+Impact+Through+Code" alt="Typing SVG" />
+  <img src="./assets/header.svg" alt="Gaurangi Garg - Computer Science Student" width="100%"/>
 </div>
 
 <div align="center">
